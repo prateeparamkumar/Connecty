@@ -17,7 +17,7 @@ function ContactForm({ onAddContact, editingContact, onUpdateContact }) {
   if (editingContact) {
     onUpdateContact({
       ...newContact,
-      id: editingContact.id
+      _id: editingContact._id
     });
   } else {
     onAddContact(newContact);

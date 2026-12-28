@@ -10,7 +10,7 @@ function ContactCard({ contact, onDeleteContact, onEditContact }) {
         Edit
       </button>
 
-      <button onClick={() => onDeleteContact(contact.id)}>
+      <button onClick={() => onDeleteContact(contact._id)}>
         Delete
       </button>
     </div>
